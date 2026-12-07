@@ -27,8 +27,11 @@ export default function ProductCard(props) {
 
       <div className="product-card-body">
         <p className="product-category">{props.category}</p>
-        <h3><span className="product-adjective">{props.adjective}</span> {props.title}</h3>
-        <p className="product-description">{props.description}</p>
+        <h3>
+          <span className="product-adjective">
+            {props.adjective} {props.title.toLowerCase()}
+          </span>
+        </h3>        <p className="product-description">{props.description}</p>
         <p className="product-note">{props.note}</p>
 
         {showDetails && (
